@@ -2,6 +2,8 @@
 
 > **BTAM531 – Artificial Intelligence (CIA-3 Project)**  
 > A closed-loop **Utility-Based & Heuristic Search Intelligent Agent** built in Python with an interactive **Streamlit** dashboard, **Explainable AI (XAI)** decision traces, dynamic obstacle re-routing, and online hotspot learning.
+>
+> 🌐 **Live Web Application:** https://smart-ambulance-dispatch-ai-bnbpjbappuipezrnrush2ar.streamlit.app/
 
 ---
 
